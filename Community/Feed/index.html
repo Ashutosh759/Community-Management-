@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feed - Community</title>
+    <link rel="stylesheet" href="feed.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">◎</div>
+                <span>community.</span>
+            </div>
+
+            <nav>
+                <a href="../Explore/index.html" class="nav-item">
+                    <div class="nav-icon">🎨</div>
+                    <span>Explore</span>
+                </a>
+                <a href="#" class="nav-item active">
+                    <div class="nav-icon">📰</div>
+                    <span>Feed</span>
+                </a>
+            </nav>
+
+            <div class="nav-section">
+                <div class="nav-section-title">From The Team</div>
+                <a href="../Events /index.html" class="nav-item">
+                    <div class="nav-icon">📅</div>
+                    <span>Events</span>
+                </a>
+                <a href="../Announcements/index.html" class="nav-item">
+                    <div class="nav-icon">📢</div>
+                    <span>Announcements</span>
+                </a>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-section-title">Connect</div>
+                <a href="../Intros/index.html" class="nav-item">
+                    <div class="nav-icon">👋</div>
+                    <span>Intros & Networking</span>
+                </a>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-section-title">Learn</div>
+                <a href="../Academy/Academy.html" class="nav-item">
+                    <div class="nav-icon">🎓</div>
+                    <span>Academy</span>
+                </a>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Pinned Post Section -->
+            <div class="pinned-section">
+                <div class="pinned-header">
+                    <span class="pin-icon">📌</span>
+                    <span>Pinned Post</span>
+                </div>
+                <div class="pinned-post" id="pinnedPost">
+                    <!-- Pinned post will be displayed here -->
+                </div>
+            </div>
+
+            <!-- Feed Header -->
+            <div class="feed-header">
+                <h2>Your Feed</h2>
+                <div class="feed-tabs">
+                    <button class="tab-btn active" data-tab="latest">Latest</button>
+                    <button class="tab-btn" data-tab="recent">Recent activity</button>
+                </div>
+            </div>
+
+            <!-- Posts Container -->
+            <div class="posts-container" id="postsContainer">
+                <!-- Posts will be dynamically loaded here -->
+            </div>
+        </main>
+
+        <!-- Right Sidebar - User Profile -->
+        <aside class="right-sidebar">
+            <div class="user-profile-card">
+                <div class="profile-banner"></div>
+                <div class="profile-avatar" id="userAvatar">A</div>
+                <div class="profile-greeting" id="profileGreeting">Good evening,</div>
+                <div class="profile-name" id="profileName">Ashutosh</div>
+                <a href="#" class="add-tagline">Add tagline</a>
+                <button class="view-profile-btn">View profile</button>
+            </div>
+
+            <!-- Leaderboard -->
+            <div class="leaderboard-card">
+                <div class="leaderboard-header">
+                    <h3>Leaderboard</h3>
+                    <button class="info-btn">ⓘ</button>
+                </div>
+                <div class="leaderboard-tabs">
+                    <button class="lb-tab active">All time</button>
+                    <button class="lb-tab">Month</button>
+                    <button class="lb-tab">Week</button>
+                </div>
+                <div class="leaderboard-list" id="leaderboardList">
+                    <!-- Leaderboard items will be loaded here -->
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="feed.js"></script>
+</body>
+</html>

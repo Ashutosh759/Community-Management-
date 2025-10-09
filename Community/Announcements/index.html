@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcements - Community</title>
+    <link rel="stylesheet" href="announcements.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">◎</div>
+                <span>community.</span>
+            </div>
+
+            <nav>
+                <a href="../Explore/index.html" class="nav-item">
+                    <div class="nav-icon">🎨</div>
+                    <span>Explore</span>
+                </a>
+                <a href="../Feed/index.html" class="nav-item">
+                    <div class="nav-icon">📰</div>
+                    <span>Feed</span>
+                </a>
+            </nav>
+
+            <div class="nav-section">
+                <div class="nav-section-title">From The Team</div>
+                <a href="../Events /index.html" class="nav-item">
+                    <div class="nav-icon">📅</div>
+                    <span>Events</span>
+                </a>
+                <div class="nav-item active">
+                    <div class="nav-icon">📢</div>
+                    <span>Announcements</span>
+                </div>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-section-title">Connect</div>
+                <a href="../Intros/index.html" class="nav-item">
+                    <div class="nav-icon">👋</div>
+                    <span>Intros & Networking</span>
+                </a>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-section-title">Learn</div>
+                <a href="../Academy/Academy.html" class="nav-item">
+                    <div class="nav-icon">🎓</div>
+                    <span>Academy</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="page-header">
+                <div class="header-icon">📢</div>
+                <h1>Announcements</h1>
+            </div>
+
+            <div class="header-actions">
+                <button class="action-btn" title="Subscribe">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/>
+                    </svg>
+                </button>
+                <button class="action-btn" title="Search">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                </button>
+                <button class="action-btn" title="Pin">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
+                    </svg>
+                </button>
+                <button class="action-btn" title="More">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="announcements-list" id="announcementsList">
+                <!-- Announcements will be loaded here -->
+            </div>
+
+            <button class="show-more-btn" id="showMoreBtn">Show more</button>
+        </main>
+    </div>
+
+    <script src="announcements.js"></script>
+</body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EarthGuardians - Protecting Our Planet</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>earthguardians</span>
+            </div>
+            
+            <!-- Main Navigation Links -->
+            <div class="nav-links">
+                <div class="dropdown">
+                    <a href="volunteers.html" class="nav-link">
+                        Volunteers
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu" id="volunteers-menu">
+                        <h3>Volunteer Opportunities</h3>
+                        <div class="dropdown-grid">
+                            <div class="dropdown-card" onclick="location.href='volunteers.html'">
+                                <i class="fas fa-hands-helping"></i>
+                                <h4>All Opportunities</h4>
+                                <p>Browse all available volunteer positions and find the perfect match for your skills.</p>
+                            </div>
+                            <div class="dropdown-card" onclick="location.href='events.html'">
+                                <i class="fas fa-calendar"></i>
+                                <h4>Events</h4>
+                                <p>Join our upcoming environmental events and community gatherings.</p>
+                            </div>
+                            <div class="dropdown-card" onclick="location.href='recognition.html'">
+                                <i class="fas fa-star"></i>
+                                <h4>Recognition</h4>
+                                <p>See how volunteers are making a difference and get inspired by their stories.</p>
+                            </div>
+                        </div>
+                        <div class="dropdown-footer">
+                            <a href="volunteers.html">
+                                <i class="fas fa-th"></i>
+                                View all volunteer opportunities
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <a href="discussion.html" class="nav-link">
+                        Community
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu" id="community-menu">
+                        <h3>Community Hub</h3>
+                        <div class="dropdown-grid">
+                            <div class="dropdown-card" onclick="location.href='discussion.html'">
+                                <i class="fas fa-comments"></i>
+                                <h4>Discussions</h4>
+                                <p>Engage in meaningful conversations about environmental topics and share your ideas.</p>
+                            </div>
+                            <div class="dropdown-card" onclick="location.href='events.html'">
+                                <i class="fas fa-calendar"></i>
+                                <h4>Events</h4>
+                                <p>Discover upcoming community events, workshops, and environmental initiatives.</p>
+                            </div>
+                            <div class="dropdown-card" onclick="location.href='members.html'">
+                                <i class="fas fa-users"></i>
+                                <h4>Members</h4>
+                                <p>Connect with fellow environmental advocates and certified guardians.</p>
+                            </div>
+                        </div>
+                        <div class="dropdown-footer">
+                            <a href="discussion.html">
+                                <i class="fas fa-th"></i>
+                                Join the community
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <a href="resources.html" class="nav-link">
+                        Resources
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu" id="resources-menu">
+                        <h3>Learning Resources</h3>
+                        <div class="dropdown-grid">
+                            <div class="dropdown-card" onclick="location.href='books.html'">
+                                <i class="fas fa-book"></i>
+                                <h4>Books</h4>
+                                <p>Discover our books on environmental protection and sustainable living.</p>
+                            </div>
+                            <div class="dropdown-card" onclick="location.href='articles.html'">
+                                <i class="fas fa-file-alt"></i>
+                                <h4>Articles</h4>
+                                <p>Read our insightful articles on eco-friendly practices and green initiatives.</p>
+                            </div>
+                            <div class="dropdown-card" onclick="location.href='videos.html'">
+                                <i class="fas fa-play"></i>
+                                <h4>Videos</h4>
+                                <p>Watch our videos for inspiring environmental stories and practical green tips.</p>
+                            </div>
+                        </div>
+                        <div class="dropdown-footer">
+                            <a href="resources.html">
+                                <i class="fas fa-th"></i>
+                                All resources
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Side Icons -->
+            <div class="nav-icons">
+                <i class="fas fa-search"></i>
+                <i class="fas fa-bell"></i>
+                <button class="add-btn">
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="avatar" onclick="location.href='profile.html'" style="cursor:pointer">
+                    <span>A</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-content">
+            <!-- User Section -->
+            <div class="sidebar-section">
+                <a href="index.html" class="sidebar-item active">
+                    <i class="fas fa-home"></i>
+                    <span>Welcome</span>
+                </a>
+                <a href="members.html" class="sidebar-item">
+                    <i class="fas fa-users"></i>
+                    <span>Members</span>
+                </a>
+                <a href="awards.html" class="sidebar-item">
+                    <i class="fas fa-trophy"></i>
+                    <span>Awards</span>
+                </a>
+                <a href="academy.html" class="sidebar-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Academy</span>
+                </a>
+            </div>
+
+            <!-- Resources Section -->
+            <div class="sidebar-section">
+                <div class="section-header">
+                    <span>Resources</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="section-items">
+                    <a href="resources.html" class="sidebar-item">
+                        <i class="fas fa-th"></i>
+                        <span>All resources</span>
+                    </a>
+                    <a href="books.html" class="sidebar-item">
+                        <i class="fas fa-book"></i>
+                        <span>Books</span>
+                    </a>
+                    <a href="articles.html" class="sidebar-item">
+                        <i class="fas fa-file-alt"></i>
+                        <span>Articles</span>
+                    </a>
+                    <a href="videos.html" class="sidebar-item">
+                        <i class="fas fa-play"></i>
+                        <span>Videos</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Community Section -->
+            <div class="sidebar-section">
+                <div class="section-header">
+                    <span>Community</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="section-items">
+                    <a href="discussion.html" class="sidebar-item">
+                        <i class="fas fa-comments"></i>
+                        <span>Discussions</span>
+                    </a>
+                    <a href="events.html" class="sidebar-item">
+                        <i class="fas fa-calendar"></i>
+                        <span>Events</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Collaboration Section -->
+            <div class="sidebar-section">
+                <div class="section-header">
+                    <span>Collaboration</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="section-items">
+                    <a href="volunteers.html" class="sidebar-item">
+                        <i class="fas fa-hands-helping"></i>
+                        <span>Volunteers</span>
+                    </a>
+                    <a href="recognition.html" class="sidebar-item">
+                        <i class="fas fa-star"></i>
+                        <span>Recognition</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="sidebar-footer">
+                <p>&copy; Copyright 2025</p>
+            </div>
+        </div>
+    </aside>
+
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+
+            <!-- Welcome Section -->
+            <section class="welcome-container">
+                <div class="welcome-container-content">
+                    <div class="welcome-text">
+                        <h1>Welcome to EarthGuardians</h1>
+                        <p>EarthGuardians is a community with over 20,000 guardians looking to protect, nurture, and preserve the environment for future generations.</p>
+                    </div>
+                    <div class="welcome-shapes">
+                        <div class="shape"></div>
+                        <div class="shape"></div>
+                        <div class="shape"></div>
+                        <div class="shape"></div>
+                        <div class="shape"></div>
+                    </div>
+                </div>
+            </section>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-images">
+                <div class="hero-image">
+                    <img src="images/Welcome/Welcome-1.jpeg" alt="Forest landscape">
+                </div>
+                <div class="hero-image">
+                    <img src="images/Welcome/Welcome-2.jpeg" alt="Volunteers cleaning up">
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission Statement -->
+        <section class="mission-section">
+            <div class="mission-card">
+                <p>We invite you to join us in our mission to safeguard our planet. By becoming a part of EarthGuardians, you can actively contribute to the betterment of our environment and help secure a sustainable future for all living beings on Earth.</p>
+            </div>
+        </section>
+
+        <!-- Organization Goals -->
+        <section class="goals-section">
+            <h2>Our organization goals</h2>
+            <div class="goals-grid">
+                <div class="goal-card">
+                    <i class="fas fa-leaf"></i>
+                    <p>Preserve natural ecosystems</p>
+                </div>
+                <div class="goal-card">
+                    <i class="fas fa-paw"></i>
+                    <p>Protecting endangered species</p>
+                </div>
+                <div class="goal-card">
+                    <i class="fas fa-recycle"></i>
+                    <p>Promote sustainable consumption</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How Can I Help Section -->
+        <section class="help-section">
+            <div class="help-header">
+                <h2>How can I help?</h2>
+                <a href="#" class="browse-link">Browse all opportunities</a>
+            </div>
+            <div class="opportunities-container">
+                <div class="opportunities-scroll">
+                    <div class="opportunity-card">
+                        <div class="opportunity-image">
+                            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&h=250&fit=crop" alt="Beach cleanup">
+                        </div>
+                        <div class="opportunity-content">
+                            <span class="location-tag">San Francisco, CA</span>
+                            <h3>Beach Cleanup Crew: 20 volunteers needed</h3>
+                            <p>Help us remove trash from a local beach to protect marine life. All collected trash will be properly sorted for recycling and waste treatment.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="opportunity-card">
+                        <div class="opportunity-image">
+                            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=250&fit=crop" alt="Tree planting">
+                        </div>
+                        <div class="opportunity-content">
+                            <span class="location-tag">New York, NY</span>
+                            <h3>Urban Tree Planting Day — Need volunteers!</h3>
+                            <p>Help combat urban heat islands and improve air quality by planting trees in strategic locations around the city. Need help from 15 volunteers.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="opportunity-card">
+                        <div class="opportunity-image">
+                            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=250&fit=crop" alt="River restoration">
+                        </div>
+                        <div class="opportunity-content">
+                            <span class="location-tag">Chicago, IL</span>
+                            <h3>River Restoration Day</h3>
+                            <p>Looking for volunteers to remove invasive plant species from riverbanks to improve water quality and protect local wildlife habitats.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="opportunity-card">
+                        <div class="opportunity-image">
+                            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=250&fit=crop" alt="Community garden">
+                        </div>
+                        <div class="opportunity-content">
+                            <span class="location-tag">Austin, TX</span>
+                            <h3>Community Garden Initiative</h3>
+                            <p>Join us in creating sustainable community gardens to promote local food production and environmental education.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

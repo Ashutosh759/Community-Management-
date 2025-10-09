@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile - Community</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">◎</div>
+                <span>community.</span>
+            </div>
+
+            <nav>
+                <a href="../Explore/index.html" class="nav-item">
+                    <div class="nav-icon">🎨</div>
+                    <span>Explore</span>
+                </a>
+                <a href="index.html" class="nav-item">
+                    <div class="nav-icon">📰</div>
+                    <span>Feed</span>
+                </a>
+            </nav>
+
+            <div class="nav-section">
+                <div class="nav-section-title">From The Team</div>
+                <a href="../Events /index.html" class="nav-item">
+                    <div class="nav-icon">📅</div>
+                    <span>Events</span>
+                </a>
+                <a href="../Announcements/index.html" class="nav-item">
+                    <div class="nav-icon">📢</div>
+                    <span>Announcements</span>
+                </a>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-section-title">Connect</div>
+                <a href="../Intros/index.html" class="nav-item">
+                    <div class="nav-icon">👋</div>
+                    <span>Intros & Networking</span>
+                </a>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-section-title">Learn</div>
+                <a href="../Academy/Academy.html" class="nav-item">
+                    <div class="nav-icon">🎓</div>
+                    <span>Academy</span>
+                </a>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Profile Header -->
+            <div class="profile-header">
+                <div class="profile-banner"></div>
+                <div class="profile-info">
+                    <div class="profile-avatar" id="profileAvatar">A</div>
+                    <div class="profile-details">
+                        <h1 class="profile-name" id="profileName">Ashutosh</h1>
+                        <p class="profile-tagline" id="profileTagline">Add tagline</p>
+                        <div class="profile-meta">
+                            <span class="meta-item">
+                                <span class="meta-icon">📅</span>
+                                <span>Joined October 2025</span>
+                            </span>
+                            <span class="meta-item">
+                                <span class="meta-icon">📍</span>
+                                <span>Community Member</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="profile-actions">
+                        <button class="edit-profile-btn">Edit Profile</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Stats -->
+            <div class="profile-stats">
+                <div class="stat-card">
+                    <div class="stat-value" id="postsCount">0</div>
+                    <div class="stat-label">Posts</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="commentsCount">0</div>
+                    <div class="stat-label">Comments</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="likesCount">0</div>
+                    <div class="stat-label">Likes Given</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="followingCount">0</div>
+                    <div class="stat-label">Following</div>
+                </div>
+            </div>
+
+            <!-- Profile Tabs -->
+            <div class="profile-tabs">
+                <button class="profile-tab active" data-tab="activity">Activity</button>
+                <button class="profile-tab" data-tab="posts">Posts</button>
+                <button class="profile-tab" data-tab="comments">Comments</button>
+                <button class="profile-tab" data-tab="about">About</button>
+            </div>
+
+            <!-- Tab Content -->
+            <div class="tab-content" id="tabContent">
+                <div class="activity-section">
+                    <h3>Recent Activity</h3>
+                    <div class="activity-list" id="activityList">
+                        <div class="activity-item">
+                            <div class="activity-icon">💬</div>
+                            <div class="activity-details">
+                                <p>You commented on a post</p>
+                                <span class="activity-time">Recently</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">♡</div>
+                            <div class="activity-details">
+                                <p>You liked several posts</p>
+                                <span class="activity-time">Today</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="right-sidebar">
+            <div class="sidebar-card">
+                <h3>Achievements</h3>
+                <div class="achievements-list">
+                    <div class="achievement-badge">
+                        <div class="badge-icon">🏆</div>
+                        <div class="badge-info">
+                            <div class="badge-name">Community Member</div>
+                            <div class="badge-desc">Joined the community</div>
+                        </div>
+                    </div>
+                    <div class="achievement-badge">
+                        <div class="badge-icon">⭐</div>
+                        <div class="badge-info">
+                            <div class="badge-name">First Post</div>
+                            <div class="badge-desc">Created your first post</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-card">
+                <h3>Interests</h3>
+                <div class="interests-list">
+                    <span class="interest-tag">Community</span>
+                    <span class="interest-tag">Networking</span>
+                    <span class="interest-tag">Learning</span>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="profile.js"></script>
+</body>
+</html>

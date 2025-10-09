@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore - Community</title>
+    <link rel="stylesheet" href="Explore.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">◎</div>
+                <span>community.</span>
+            </div>
+
+            <nav>
+                <div class="nav-item active">
+                    <div class="nav-icon">🎨</div>
+                    <span>Explore</span>
+                </div>
+                <a href="../Feed/index.html" class="nav-item">
+                    <div class="nav-icon">📰</div>
+                    <span>Feed</span>
+                </a>
+            </nav>
+
+            <div class="nav-section">
+                <div class="nav-section-title">From The Team</div>
+                <a href="../Events /index.html" class="nav-item">
+                    <div class="nav-icon">📅</div>
+                    <span>Events</span>
+                </a>
+                <a href="../Announcements/index.html" class="nav-item">
+                    <div class="nav-icon">📢</div>
+                    <span>Announcements</span>
+                </a>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-section-title">Connect</div>
+                <a href="../Intros/index.html" class="nav-item">
+                    <div class="nav-icon">👋</div>
+                    <span>Intros & Networking</span>
+                </a>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-section-title">Learn</div>
+                <a href="../Academy/Academy.html" class="nav-item">
+                    <div class="nav-icon">🎓</div>
+                    <span>Academy</span>
+                </a>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- What's New Section -->
+            <section class="feed-section">
+                <div class="section-header">
+                    <h2 class="section-title">What's new</h2>
+                    <a href="#" class="view-all">View all</a>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" data-tab="product">Product</button>
+                    <button class="tab" data-tab="events">Events</button>
+                </div>
+
+                <div class="cards-container">
+                    <div class="post-card">
+                        <div class="post-header">
+                            <img src="https://i.pravatar.cc/150?img=1" alt="Mo Malayeri" class="avatar">
+                            <div class="post-author-info">
+                                <div class="author-name">
+                                    Mo Malayeri
+                                    <span class="verified-badge">✓</span>
+                                </div>
+                                <div class="post-meta">21 days ago · I'm here to learn</div>
+                            </div>
+                        </div>
+                        <h3 class="post-title">August 2025: Improvements & Fixes</h3>
+                        <p class="post-excerpt">New Enhancements Zapier: Draft & Schedule Support: You can now draft and schedule posts using the Zapier integration, giving you more control and flexibility when automating content creation. Cookie SDK for Custom Apps: A new...</p>
+                        <div class="post-stats">
+                            <div class="stat" data-post-id="wn1" onclick="toggleLike('wn1')" style="cursor: pointer;">
+                                <span class="icon">♡</span>
+                                <span class="count">12</span>
+                            </div>
+                            <div class="stat">
+                                <span class="icon">💬</span>
+                                <span class="count">3</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="post-card">
+                        <div class="post-header">
+                            <img src="https://i.pravatar.cc/150?img=2" alt="Ali Shabani" class="avatar">
+                            <div class="post-author-info">
+                                <div class="author-name">
+                                    Ali Shabani
+                                    <span class="verified-badge">✓</span>
+                                </div>
+                                <div class="post-meta">2 months ago</div>
+                            </div>
+                        </div>
+                        <h3 class="post-title">Introducing Polls 🗳️</h3>
+                        <p class="post-excerpt">We're thrilled to announce that Polls are now live in Bettermode! This has been the most requested and wishlisted feature from our community, and we're excited to finally deliver it. Whether you're collecting product input,...</p>
+                        <div class="post-stats">
+                            <div class="stat" data-post-id="wn2" onclick="toggleLike('wn2')" style="cursor: pointer;">
+                                <span class="icon">♡</span>
+                                <span class="count">41</span>
+                            </div>
+                            <div class="stat">
+                                <span class="icon">💬</span>
+                                <span class="count">40</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="post-card">
+                        <div class="post-header">
+                            <img src="https://i.pravatar.cc/150?img=3" alt="Farzad Shafiei" class="avatar">
+                            <div class="post-author-info">
+                                <div class="author-name">
+                                    Farzad Shafiei
+                                </div>
+                                <div class="post-meta">2 months ago</div>
+                            </div>
+                        </div>
+                        <h3 class="post-title">Smarter, Trusted, and Better Search 🔍</h3>
+                        <p class="post-excerpt">When we launched AI-powered search with Ask, our goal was to help you discover answers in your community faster. Since then, we've seen how powerful this tool can be, especially in communities with rich content...</p>
+                        <div class="post-stats">
+                            <div class="stat" data-post-id="wn3" onclick="toggleLike('wn3')" style="cursor: pointer;">
+                                <span class="icon">♡</span>
+                                <span class="count">20</span>
+                            </div>
+                            <div class="stat">
+                                <span class="icon">💬</span>
+                                <span class="count">11</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Discussions Section -->
+            <section class="feed-section">
+                <div class="section-header">
+                    <h2 class="section-title">Discussions</h2>
+                    <a href="#" class="view-all">View All</a>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" data-tab="trending">Trending</button>
+                    <button class="tab" data-tab="latest">Latest</button>
+                </div>
+
+                <div class="cards-container">
+                    <div class="discussion-card">
+                        <div class="post-header">
+                            <img src="https://i.pravatar.cc/150?img=1" alt="Mo Malayeri" class="avatar">
+                            <div class="post-author-info">
+                                <div class="author-name">
+                                    Mo Malayeri
+                                    <span class="verified-badge">✓</span>
+                                </div>
+                                <div class="post-meta">2 months ago · Posted in Ask the Community</div>
+                            </div>
+                        </div>
+                        <h3 class="post-title">Polls Are Coming! 🎉 Are you ready?</h3>
+                        <p class="post-excerpt">We're launching an exciting new way to engage your community: Polls! But before we officially roll this feature out, let's have some fun. 👇 Help us test it out with this quick poll: 👇 Vote now and let's see which type dominates our...</p>
+                        <div class="post-stats">
+                            <div class="stat" data-post-id="disc1" onclick="toggleLike('disc1')" style="cursor: pointer;">
+                                <span class="icon">↑</span>
+                                <span class="count">14</span>
+                            </div>
+                            <div class="stat">
+                                <span class="icon">💬</span>
+                                <span class="count">2</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="discussion-card">
+                        <div class="post-header">
+                            <img src="https://i.pravatar.cc/150?img=4" alt="Gregory Willis" class="avatar">
+                            <div class="post-author-info">
+                                <div class="author-name">
+                                    Gregory Willis
+                                </div>
+                                <div class="post-meta">4 months ago · Posted in Ask the Community</div>
+                            </div>
+                        </div>
+                        <h3 class="post-title">AI Enhanced Posting</h3>
+                        <p class="post-excerpt">I just wanted to share for a moment some of the excellent things you can accomplish with Bettermodes custom apps capabilities. We have integrated Claude and DeepSeek AI Chat and recently added AI post enhancing capabilities....</p>
+                        <div class="post-stats">
+                            <div class="stat" data-post-id="disc2" onclick="toggleLike('disc2')" style="cursor: pointer;">
+                                <span class="icon">↑</span>
+                                <span class="count">12</span>
+                            </div>
+                            <div class="stat">
+                                <span class="icon">💬</span>
+                                <span class="count">6</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="discussion-card">
+                        <div class="post-header">
+                            <div class="avatar avatar-text">AP</div>
+                            <div class="post-author-info">
+                                <div class="author-name">
+                                    Anthony Pharaoh
+                                </div>
+                                <div class="post-meta">5 months ago · Posted in Ask the Community</div>
+                            </div>
+                        </div>
+                        <h3 class="post-title">Disable users adding themselves to spaces</h3>
+                        <p class="post-excerpt">Hi All, We've been experiencing a lot of spam activity from bots attempting to upload posts each day. Thanks to the moderation system automatically flagging these...</p>
+                        <div class="post-stats">
+                            <div class="stat" data-post-id="disc3" onclick="toggleLike('disc3')" style="cursor: pointer;">
+                                <span class="icon">↑</span>
+                                <span class="count">11</span>
+                            </div>
+                            <div class="stat">
+                                <span class="icon">💬</span>
+                                <span class="count">8</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Videos & Tutorials Section -->
+            <section class="feed-section">
+                <div class="section-header">
+                    <h2 class="section-title">Videos & Tutorials</h2>
+                    <a href="#" class="view-all">View Academy</a>
+                </div>
+
+                <div class="video-grid">
+                    <div class="video-card">
+                        <div class="video-thumbnail" style="background: linear-gradient(135deg, #4c1d95 0%, #5b21b6 100%);">
+                            <div class="video-badge">
+                                <span class="badge-icon">🎓</span>
+                                <span class="badge-text">Bettermode Academy</span>
+                            </div>
+                            <div class="video-preview-image">
+                                <div class="play-icon">▶</div>
+                            </div>
+                        </div>
+                        <div class="video-content">
+                            <h3 class="video-title">Apps and Integrations</h3>
+                            <p class="video-description">Learn the basic fundamentals of getting started with Bettermode! In this video, Jacob will guide you around our app store as well as showing you our developers portal, so you can build your own apps on top of Bettermode!</p>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-thumbnail" style="background: linear-gradient(135deg, #ea580c 0%, #f59e0b 100%);">
+                            <div class="video-badge">
+                                <span class="badge-icon">🎓</span>
+                                <span class="badge-text">Bettermode Academy</span>
+                            </div>
+                            <div class="video-preview-image">
+                                <div class="play-icon">▶</div>
+                            </div>
+                        </div>
+                        <div class="video-content">
+                            <h3 class="video-title">Analytics and Moderation</h3>
+                            <p class="video-description">Learn the basic fundamentals of getting started with Bettermode! In this video, Jacob will guide you around the analytics section as well as showing you all the different moderation settings that you have at your disposal in your...</p>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-thumbnail" style="background: linear-gradient(135deg, #7c3aed 0%, #a855f7 100%);">
+                            <div class="video-badge">
+                                <span class="badge-icon">🎓</span>
+                                <span class="badge-text">Bettermode Academy</span>
+                            </div>
+                            <div class="video-preview-image">
+                                <div class="play-icon">▶</div>
+                            </div>
+                        </div>
+                        <div class="video-content">
+                            <h3 class="video-title">Access and Permissions</h3>
+                            <p class="video-description">Learn the basic fundamentals of getting started with Bettermode! In this video, we'll guide you through how to set up user roles and permissions on Bettermode as well as how to manage access permissions at the community level...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="Explore.js"></script>
+</body>
+</html>

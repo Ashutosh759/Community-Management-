@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EarthGuardians - Recognition</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="logo" onclick="location.href='index.html'" style="cursor:pointer"><i class="fas fa-leaf"></i><span>earthguardians</span></div>
+            <div class="nav-links">
+                <div class="dropdown">
+                    <a href="volunteers.html" class="nav-link">
+                        Volunteers
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu" id="volunteers-menu">
+                        <h3>Volunteer Opportunities</h3>
+                        <div class="dropdown-grid">
+                            <div class="dropdown-card" onclick="location.href='volunteers.html'">
+                                <i class="fas fa-hands-helping"></i>
+                                <h4>All Opportunities</h4>
+                                <p>Browse all available volunteer positions and find the perfect match for your skills.</p>
+                            </div>
+                            <div class="dropdown-card" onclick="location.href='events.html'">
+                                <i class="fas fa-calendar"></i>
+                                <h4>Events</h4>
+                                <p>Join our upcoming environmental events and community gatherings.</p>
+                            </div>
+                            <div class="dropdown-card" onclick="location.href='recognition.html'">
+                                <i class="fas fa-star"></i>
+                                <h4>Recognition</h4>
+                                <p>See how volunteers are making a difference and get inspired by their stories.</p>
+                            </div>
+                        </div>
+                        <div class="dropdown-footer">
+                            <a href="volunteers.html">
+                                <i class="fas fa-th"></i>
+                                View all volunteer opportunities
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <a href="discussion.html" class="nav-link">
+                        Community
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu" id="community-menu">
+                        <h3>Community Hub</h3>
+                        <div class="dropdown-grid">
+                            <div class="dropdown-card" onclick="location.href='discussion.html'">
+                                <i class="fas fa-comments"></i>
+                                <h4>Discussions</h4>
+                                <p>Engage in meaningful conversations about environmental topics and share your ideas.</p>
+                            </div>
+                            <div class="dropdown-card" onclick="location.href='events.html'">
+                                <i class="fas fa-calendar"></i>
+                                <h4>Events</h4>
+                                <p>Discover upcoming community events, workshops, and environmental initiatives.</p>
+                            </div>
+                            <div class="dropdown-card" onclick="location.href='members.html'">
+                                <i class="fas fa-users"></i>
+                                <h4>Members</h4>
+                                <p>Connect with fellow environmental advocates and certified guardians.</p>
+                            </div>
+                        </div>
+                        <div class="dropdown-footer">
+                            <a href="discussion.html">
+                                <i class="fas fa-th"></i>
+                                Join the community
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <a href="resources.html" class="nav-link">
+                        Resources
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu" id="resources-menu">
+                        <h3>Learning Resources</h3>
+                        <div class="dropdown-grid">
+                            <div class="dropdown-card" onclick="location.href='books.html'">
+                                <i class="fas fa-book"></i>
+                                <h4>Books</h4>
+                                <p>Discover our books on environmental protection and sustainable living.</p>
+                            </div>
+                            <div class="dropdown-card" onclick="location.href='articles.html'">
+                                <i class="fas fa-file-alt"></i>
+                                <h4>Articles</h4>
+                                <p>Read our insightful articles on eco-friendly practices and green initiatives.</p>
+                            </div>
+                            <div class="dropdown-card" onclick="location.href='videos.html'">
+                                <i class="fas fa-play"></i>
+                                <h4>Videos</h4>
+                                <p>Watch our videos for inspiring environmental stories and practical green tips.</p>
+                            </div>
+                        </div>
+                        <div class="dropdown-footer">
+                            <a href="resources.html">
+                                <i class="fas fa-th"></i>
+                                All resources
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="nav-icons"><i class="fas fa-search"></i><i class="fas fa-bell"></i><button class="add-btn"><i class="fas fa-plus"></i></button><div class="avatar" onclick="location.href='profile.html'" style="cursor:pointer"><span>A</span></div></div>
+        </div>
+    </nav>
+
+    <aside class="sidebar">
+        <div class="sidebar-content">
+            <div class="sidebar-section">
+                <a href="index.html" class="sidebar-item"><i class="fas fa-home"></i><span>Welcome</span></a>
+                <a href="members.html" class="sidebar-item"><i class="fas fa-users"></i><span>Members</span></a>
+                <a href="awards.html" class="sidebar-item"><i class="fas fa-trophy"></i><span>Awards</span></a>
+                <a href="academy.html" class="sidebar-item"><i class="fas fa-graduation-cap"></i><span>Academy</span></a>
+            </div>
+            <div class="sidebar-section">
+                <div class="section-header"><span>Resources</span><i class="fas fa-chevron-down"></i></div>
+                <div class="section-items">
+                    <a href="resources.html" class="sidebar-item"><i class="fas fa-th"></i><span>All resources</span></a>
+                    <a href="books.html" class="sidebar-item"><i class="fas fa-book"></i><span>Books</span></a>
+                    <a href="articles.html" class="sidebar-item"><i class="fas fa-file-alt"></i><span>Articles</span></a>
+                    <a href="videos.html" class="sidebar-item"><i class="fas fa-play"></i><span>Videos</span></a>
+                </div>
+            </div>
+            <div class="sidebar-section">
+                <div class="section-header"><span>Community</span><i class="fas fa-chevron-down"></i></div>
+                <div class="section-items">
+                    <a href="discussion.html" class="sidebar-item"><i class="fas fa-comments"></i><span>Discussions</span></a>
+                    <a href="events.html" class="sidebar-item"><i class="fas fa-calendar"></i><span>Events</span></a>
+                </div>
+            </div>
+            <div class="sidebar-section">
+                <div class="section-header"><span>Collaboration</span><i class="fas fa-chevron-down"></i></div>
+                <div class="section-items">
+                    <a href="volunteers.html" class="sidebar-item"><i class="fas fa-hands-helping"></i><span>Volunteers</span></a>
+                    <a href="recognition.html" class="sidebar-item active"><i class="fas fa-star"></i><span>Recognition</span></a>
+                </div>
+            </div>
+            <div class="sidebar-footer"><p>&copy; Copyright 2025</p></div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <section class="page-hero">
+            <div class="page-hero-content">
+                <div>
+                    <h1>Recognition</h1>
+                    <p>We may not be able to hear Mother Nature's gratitude, but we sure express ours!</p>
+                </div>
+                <div class="page-hero-graphic">
+                    <div class="tile"></div><div class="tile alt"></div><div class="tile alt"></div>
+                    <div class="tile alt"></div><div class="tile"></div><div class="tile circle"></div>
+                    <div class="tile"></div><div class="tile alt"></div><div class="tile tall"></div>
+                </div>
+            </div>
+        </section>
+
+        <h2 style="font-size:18px; margin-bottom:12px;">Members of the week</h2>
+        <div class="grid-2">
+            <div class="card media"><div class="media" style="background:#e8f5e9;"><img src="images/Discussion&Recognition/Recognition-1.png"/></div><div class="body"><div class="title">Thanks to Lisa Wilson donation...</div><p class="muted">Lisa Wilson's generous donation empowers us to revive and preserve 10 acres of precious woodland.</p><button class="cta">Kudos</button></div></div>
+            <div class="card media"><div class="media" style="background:#eef7ff;"><img src="images/Discussion&Recognition/Recognition-2.png"/></div><div class="body"><div class="title">Kevin Smith promoted EarthGuardians...</div><p class="muted">TV appearance witnessed by over 1 million viewers amplifies our noble cause.</p><button class="cta">Kudos</button></div></div>
+            <div class="card media"><div class="media" style="background:#e8f5e9;"><img src="images/Discussion&Recognition/Recognition-3.png"/></div><div class="body"><div class="title">Laura Garcia coordinated 500+ volunteers</div><p class="muted">Restoring Yosemite's river—creating a cleaner sanctuary.</p><button class="cta">Kudos</button></div></div>
+            <div class="card media"><div class="media" style="background:#eef7ff;"><img src="images/Discussion&Recognition/Recognition-4.png"/></div><div class="body"><div class="title">Celebrating 50th Jennifer White's volunteering</div><p class="muted">A remarkable journey of love and dedication.</p><button class="cta">Kudos</button></div></div>
+        </div>
+
+        <section style="margin-top:24px;">
+            <h2 style="font-size:18px; margin-bottom:8px;">Certified guardians</h2>
+            <p class="muted" style="margin-bottom:14px;">A certified guardian is anyone who has previously supported our cause of preserving the environment and creating a sustainable future. You can identify certified guardians by having one of the badges below. If you have recently assisted an event, volunteered, etc, you can expect to have your badge enabled within a few days — Welcome on board.</p>
+            <div class="badges-grid">
+                <div class="badge-card"><div class="badge-icon"><i class="fas fa-heart"></i></div><h3>Donor</h3><p>Supportive contributor investing in environmental initiatives and projects.</p></div>
+                <div class="badge-card"><div class="badge-icon"><i class="fas fa-dollar-sign"></i></div><h3>Fundraiser</h3><p>Organizes financial campaigns to benefit environmental causes and organizations.</p></div>
+                <div class="badge-card"><div class="badge-icon"><i class="fas fa-users"></i></div><h3>Coordinator</h3><p>Efficiently manages environmental events, projects, and collaborations for positive impact.</p></div>
+                <div class="badge-card"><div class="badge-icon"><i class="fas fa-bullhorn"></i></div><h3>Advocate</h3><p>Promoter of eco-friendly practices and policies for a sustainable future.</p></div>
+                <div class="badge-card"><div class="badge-icon"><i class="fas fa-hand-holding-heart"></i></div><h3>Volunteer</h3><p>Selflessly offers time and effort to assist environmental projects and campaigns.</p></div>
+                <div class="badge-card"><div class="badge-icon"><i class="fas fa-leaf"></i></div><h3>Activist</h3><p>Engaged individual advocating for environmental issues and driving positive change.</p></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

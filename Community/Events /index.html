@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - Community</title>
+    <link rel="Stylesheet" href="Events.css">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">◎</div>
+            <span>community.</span>
+        </div>
+
+        <div class="nav-section">
+            <a href="../Explore/index.html" class="nav-item">
+                <span>🎨</span>
+                <span>Explore</span>
+            </a>
+            <a href="../Feed/index.html" class="nav-item">
+                <span>📁</span>
+                <span>Feed</span>
+            </a>
+        </div>
+
+        <div class="nav-section">
+            <div class="nav-title">From the Team</div>
+            <div class="nav-item active">
+                <span>📅</span>
+                <span>Events</span>
+            </div>
+            <a href="../Announcements/index.html" class="nav-item">
+                <span>📢</span>
+                <span>Announcements</span>
+            </a>
+        </div>
+
+        <div class="nav-section">
+            <div class="nav-title">Connect</div>
+            <a href="../Intros/index.html" class="nav-item">
+                <span>👋</span>
+                <span>Intros & Networking</span>
+            </a>
+        </div>
+
+        <div class="nav-section">
+            <div class="nav-title">Learn</div>
+            <a href="../Academy/Academy.html" class="nav-item">
+                <span>🎓</span>
+                <span>Academy</span>
+            </a>
+        </div>
+
+    </div>
+
+    <div class="main-content">
+        <div class="events-section">
+            <div class="header">
+                <h1>Community Events</h1>
+                <p>Join us for upcoming workshops, webinars, and community gatherings</p>
+            </div>
+
+            <button class="create-event-btn" onclick="openModal()">+ Create Event</button>
+
+            <div class="events-grid" id="eventsGrid">
+                <!-- Events will be dynamically loaded here -->
+            </div>
+        </div>
+
+        <div class="calendar-sidebar">
+            <div class="calendar">
+                <div class="calendar-header">
+                    <div class="calendar-title" id="calendarTitle">October 2025</div>
+                    <div class="calendar-nav">
+                        <button onclick="changeMonth(-1)">←</button>
+                        <button onclick="changeMonth(1)">→</button>
+                    </div>
+                </div>
+                <div class="calendar-days">
+                    <div class="calendar-day-label">S</div>
+                    <div class="calendar-day-label">M</div>
+                    <div class="calendar-day-label">T</div>
+                    <div class="calendar-day-label">W</div>
+                    <div class="calendar-day-label">T</div>
+                    <div class="calendar-day-label">F</div>
+                    <div class="calendar-day-label">S</div>
+                </div>
+                <div class="calendar-days" id="calendarDates">
+                    <!-- Calendar dates will be dynamically generated -->
+                </div>
+            </div>
+
+            <div class="upcoming-events">
+                <div class="upcoming-title">UPCOMING EVENTS</div>
+                <div id="upcomingEventsList">
+                    <!-- Upcoming events will be dynamically loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Event Creation Modal -->
+    <div class="modal" id="eventModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Create New Event</h2>
+                <button class="close-btn" onclick="closeModal()">&times;</button>
+            </div>
+            <form id="eventForm">
+                <div class="form-group">
+                    <label class="form-label">Event Title</label>
+                    <input type="text" class="form-input" id="eventTitle" required placeholder="Enter event title">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Description</label>
+                    <textarea class="form-textarea" id="eventDescription" required placeholder="Describe your event"></textarea>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Date</label>
+                        <input type="date" class="form-input" id="eventDate" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Time</label>
+                        <input type="time" class="form-input" id="eventTime" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Priority</label>
+                    <select class="form-select" id="eventPriority" required>
+                        <option value="high">High Priority</option>
+                        <option value="medium" selected>Medium Priority</option>
+                        <option value="low">Low Priority</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Event Icon (Emoji)</label>
+                    <input type="text" class="form-input" id="eventIcon" placeholder="🎉" maxlength="2">
+                </div>
+                
+                <button type="submit" class="submit-btn">Create Event</button>
+            </form>
+        </div>
+    </div>
+    <script src="Events.js"></script>
+</body>
+</html>

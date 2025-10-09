@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting Started with Bettermode - Academy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #000;
+            color: #fff;
+        }
+
+        .container {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 280px;
+            background: #0a0a0a;
+            padding: 20px;
+            border-right: 1px solid #1a1a1a;
+            position: fixed;
+            height: 100vh;
+            overflow-y: auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 30px;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .logo-icon {
+            width: 32px;
+            height: 32px;
+            background: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #000;
+        }
+
+        .nav-section {
+            margin-bottom: 24px;
+        }
+
+        .nav-section-title {
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 12px;
+            border-radius: 8px;
+            color: #ccc;
+            cursor: pointer;
+            transition: all 0.2s;
+            margin-bottom: 4px;
+            text-decoration: none;
+        }
+
+        .nav-item:hover {
+            background: #1a1a1a;
+            color: #fff;
+        }
+
+        .nav-item.active {
+            background: #6366f1;
+            color: #fff;
+        }
+
+        a.nav-item {
+            text-decoration: none;
+            color: #ccc;
+        }
+
+        a.nav-item:visited {
+            color: #ccc;
+        }
+
+        a.nav-item:hover {
+            color: #fff;
+        }
+
+        a.nav-item:visited:hover {
+            color: #fff;
+        }
+
+        .nav-icon {
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-left: 280px;
+            flex: 1;
+            background: #000;
+        }
+
+        /* Header Banner */
+        .header-banner {
+            background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+            padding: 40px 60px;
+            border-bottom: 1px solid #1a1a1a;
+        }
+
+        .breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            font-size: 14px;
+            color: #888;
+        }
+
+        .breadcrumb a {
+            color: #888;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .breadcrumb a:hover {
+            color: #fff;
+        }
+
+        .breadcrumb-icon {
+            background: #6366f1;
+            width: 24px;
+            height: 24px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+        }
+
+        .page-title-section {
+            margin-bottom: 10px;
+        }
+
+        .page-subtitle {
+            font-size: 14px;
+            color: #888;
+            margin-bottom: 12px;
+        }
+
+        .page-title {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 0;
+        }
+
+        .more-options {
+            position: absolute;
+            top: 40px;
+            right: 60px;
+            background: #1a1a1a;
+            border: none;
+            color: #fff;
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+
+        .more-options:hover {
+            background: #2a2a2a;
+        }
+
+        /* Video Section */
+        .video-section {
+            padding: 40px 60px;
+        }
+
+        .video-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #0a0a0a;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            background: #000;
+        }
+
+        .video-wrapper video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .video-description {
+            padding: 30px;
+        }
+
+        .video-description h2 {
+            font-size: 20px;
+            margin-bottom: 12px;
+            color: #fff;
+        }
+
+        .video-description p {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #888;
+        }
+
+        /* Related Videos */
+        .related-section {
+            padding: 40px 60px 80px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .related-card {
+            background: #0f0f0f;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.2s, box-shadow 0.2s;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .related-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+        }
+
+        .related-thumbnail {
+            width: 100%;
+            height: 180px;
+            background: #1a1a1a;
+        }
+
+        .related-thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .related-content {
+            padding: 16px;
+        }
+
+        .related-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .related-description {
+            font-size: 13px;
+            color: #888;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">○</div>
+                <span>community.</span>
+            </div>
+
+            <nav>
+                <a href="../Explore/index.html" class="nav-item">
+                    <div class="nav-icon">📚</div>
+                    <span>Explore</span>
+                </a>
+                <a href="../Feed/index.html" class="nav-item">
+                    <div class="nav-icon">📰</div>
+                    <span>Feed</span>
+                </a>
+            </nav>
+
+            <div class="nav-section">
+                <div class="nav-section-title">From The Team</div>
+                <a href="../Events /index.html" class="nav-item">
+                    <div class="nav-icon">📅</div>
+                    <span>Events</span>
+                </a>
+                <a href="../Announcements/index.html" class="nav-item">
+                    <div class="nav-icon">📢</div>
+                    <span>Announcements</span>
+                </a>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-section-title">Connect</div>
+                <a href="../Intros/index.html" class="nav-item">
+                    <div class="nav-icon">👋</div>
+                    <span>Intros & Networking</span>
+                </a>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-section-title">Learn</div>
+                <a href="Academy.html" class="nav-item active">
+                    <div class="nav-icon">🎓</div>
+                    <span>Academy</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header Banner -->
+            <div class="header-banner">
+                <button class="more-options">⋯</button>
+                
+                <div class="breadcrumb">
+                    <a href="#">
+                        <span class="breadcrumb-icon">←</span>
+                    </a>
+                    <a href="#">
+                        <span class="breadcrumb-icon">🎓</span>
+                        <span>Academy</span>
+                    </a>
+                </div>
+
+                <div class="page-title-section">
+                    <div class="page-subtitle">Bettermode Academy</div>
+                    <h1 class="page-title">Video & Tutorials</h1>
+                </div>
+            </div>
+
+            <!-- Video Section -->
+            <div class="video-section">
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <video controls>
+                            <source src="video/Getting Started with Bettermode.mp4" type="video/mp4">
+                            <source src="your-video-file.webm" type="video/webm">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="video-description">
+                        <h2>Getting Started with Community</h2>
+                        <p>Take a tour around administration and learn how to create collections and spaces to organize your community.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Videos -->
+            <div class="related-section">
+                <h2 class="section-title">MORE VIDEOS</h2>
+                <div class="related-grid">
+                    <a href="Second.html" class="related-card">
+                        <div class="related-thumbnail">
+                            <img src="image/Thumbnail-2.avif" alt="Building Blocks">
+                        </div>
+                        <div class="related-content">
+                            <h3 class="related-title">Community Building Blocks</h3>
+                            <p class="related-description">Learn the basic fundamentals of getting started with Bettermode!</p>
+                        </div>
+                    </a>
+
+                    <a href="#" class="related-card">
+                        <div class="related-thumbnail">
+                            <img src="image/Thumbnail-3.avif" alt="Branding">
+                        </div>
+                        <div class="related-content">
+                            <h3 class="related-title">Branding and Appearance</h3>
+                            <p class="related-description">Customize your community's look and feel.</p>
+                        </div>
+                    </a>
+
+                    <a href="#" class="related-card">
+                        <div class="related-thumbnail">
+                            <img src="image/Thumbnail-4.avif" alt="Users">
+                        </div>
+                        <div class="related-content">
+                            <h3 class="related-title">Users and Members</h3>
+                            <p class="related-description">Manage your community members effectively.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

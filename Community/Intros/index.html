@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intros & Networking - Community</title>
+    <link rel="stylesheet" href="intros.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">◎</div>
+                <span>community.</span>
+            </div>
+
+            <nav>
+                <a href="../Explore/index.html" class="nav-item">
+                    <div class="nav-icon">🎨</div>
+                    <span>Explore</span>
+                </a>
+                <a href="../Feed/index.html" class="nav-item">
+                    <div class="nav-icon">📰</div>
+                    <span>Feed</span>
+                </a>
+            </nav>
+
+            <div class="nav-section">
+                <div class="nav-section-title">From The Team</div>
+                <a href="../Events /index.html" class="nav-item">
+                    <div class="nav-icon">📅</div>
+                    <span>Events</span>
+                </a>
+                <a href="../Announcements/index.html" class="nav-item">
+                    <div class="nav-icon">📢</div>
+                    <span>Announcements</span>
+                </a>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-section-title">Connect</div>
+                <div class="nav-item active">
+                    <div class="nav-icon">👋</div>
+                    <span>Intros & Networking</span>
+                </div>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-section-title">Learn</div>
+                <a href="../Academy/Academy.html" class="nav-item">
+                    <div class="nav-icon">🎓</div>
+                    <span>Academy</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <div class="hero-icon">👋</div>
+                <h1 class="hero-title">Say Hello!</h1>
+                <p class="hero-subtitle">Get to know other Better Builders and share something about yourself!</p>
+                
+                <div class="hero-actions">
+                    <button class="btn-primary" id="addDiscussionBtn">Add discussion</button>
+                    <button class="btn-icon" title="Subscribe">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/>
+                        </svg>
+                    </button>
+                    <button class="btn-icon" title="Search">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </button>
+                    <button class="btn-icon" title="Pin">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
+                        </svg>
+                    </button>
+                    <button class="btn-icon" title="More">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Info Section -->
+            <div class="info-section">
+                <h2 class="info-title">Introducing yourself to the community! 👋</h2>
+                <p class="info-text">Introduce yourself, spark connections, and get to know other community members.</p>
+                <p class="info-text">Create a post to help us get to know you better. You can use these sample questions to start with:</p>
+                
+                <ul class="info-list">
+                    <li>What is your current role?</li>
+                    <li>Share some of your skills and experience!</li>
+                    <li>What's your favourite thing about working with communities?</li>
+                    <li>What are your top 3 goals for your community?</li>
+                    <li>What have you learned recently about community building/community engagement?</li>
+                </ul>
+            </div>
+
+            <!-- Input Section -->
+            <div class="input-section">
+                <div class="avatar">A</div>
+                <input type="text" class="intro-input" placeholder="Take a minute to introduce yourself!" id="introInput">
+            </div>
+
+            <!-- Posts List -->
+            <div class="posts-list" id="postsList">
+                <!-- Posts will be loaded here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Add Discussion Modal -->
+    <div class="modal" id="addDiscussionModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Add Discussion</h2>
+                <button class="modal-close" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <input type="text" class="modal-input" id="discussionTitle" placeholder="Discussion title">
+                <textarea class="modal-textarea" id="discussionContent" placeholder="Share your introduction..."></textarea>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary" id="cancelBtn">Cancel</button>
+                <button class="btn-primary" id="submitBtn">Post</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="intros.js"></script>
+</body>
+</html>
